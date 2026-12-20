@@ -1,0 +1,15 @@
+İşlem: Şifreleme
+Giriş dosyası: metin.txt
+Çıkış dosyası: sifreli.txt
+Süre: 0.000059700 sn
+------------------------------
+İşlem: Şifre çözme
+Giriş dosyası: sifreli.txt
+Çıkış dosyası: cozulmus.txt
+Süre: 0.000068700 sn
+------------------------------
+İşlem: Şifreleme
+Giriş dosyası: metin.txt
+Çıkış dosyası: sifreli.txt
+Süre: 0.000058900 sn
+------------------------------
